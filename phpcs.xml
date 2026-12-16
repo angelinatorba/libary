@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<ruleset name="ChocolateFactoryLib">
+    <description>PSR-12 coding standard</description>
+    <file>src</file>
+    <rule ref="PSR12">
+        <!-- Игнорируем предупреждение о require_once в файлах с классами -->
+        <exclude name="PSR1.Files.SideEffects"/>
+    </rule>
+</ruleset>
