@@ -13,4 +13,4 @@ abstract class ChocolateFactory
     }
 
     abstract protected function createSnack(string $type): Snack;
-} 
+}
