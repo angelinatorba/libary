@@ -2,7 +2,6 @@
 
 namespace Sweetworks\Candy;
 
-require_once __DIR__ . '/Snack.php';
 
 abstract class ChocolateFactory
 {
@@ -14,4 +13,4 @@ abstract class ChocolateFactory
     }
 
     abstract protected function createSnack(string $type): Snack;
-}
+} 
